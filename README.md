@@ -1,0 +1,1 @@
+#To iniciate game enviroment: source .venv/bin/activate
