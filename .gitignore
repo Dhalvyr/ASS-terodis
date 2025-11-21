@@ -10,3 +10,4 @@ wheels/
 .venv
 # All above was autom. generated
 game_state.jsonl
+game_events.jsonl
